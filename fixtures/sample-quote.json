@@ -1,0 +1,51 @@
+{
+  "proposal": {
+    "folio": "RM-14042026-0130",
+    "validUntil": "28 de ABRIL del 2026",
+    "priceChangeNote": "sujeto a cambios de precio sin previo aviso"
+  },
+  "preparedFor": "Sebastian",
+  "event": {
+    "type": "BODA",
+    "serviceTitle": "RENTA Y MANEJO DE EQUIPO DE AUDIO",
+    "date": "25 June 2026",
+    "time": "5 PM",
+    "venue": "Salon mirador",
+    "rehearsal": "si"
+  },
+  "includedItems": [
+    "2x Bocinas",
+    "1x Mezcladora",
+    "1x Micrófonos",
+    "Reproducción de audio",
+    "Servicio e instalación de equipo",
+    "Viáticos"
+  ],
+  "lineItems": [
+    {
+      "description": "Renta de equipo de Audio",
+      "amount": 3000
+    },
+    {
+      "description": "Servicio de instalación y manejo de equipo",
+      "amount": 1950
+    },
+    {
+      "description": "Viáticos",
+      "amount": 350
+    }
+  ],
+  "tax": {
+    "label": "IMPUESTOS (16% IVA)",
+    "amount": 848
+  },
+  "paymentTerms": {
+    "depositPercent": 50,
+    "note": "Una vez aceptada la propuesta, se solicita un anticipo del 50% para apartar la fecha. El saldo restante se liquida el día del evento."
+  },
+  "company": {
+    "name": "ROCKLAND MEDIA ASSOCIATES, S.A. DE C.V.",
+    "phone": "+52 (625) 197 - 6088",
+    "email": "info@rocklandmedia.com.mx"
+  }
+}
